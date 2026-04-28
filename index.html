@@ -3,19 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Węgorz w Polsce - Tajemnice Polskich Wód</title>
+    <title>Rekordowe Węgorze w Polsce</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header>
+        <div class="student-bar">
+            Projekt WSP | Wykonał/a: [Hubert Sieradzki] | Nr albumu: [127608]
+        </div>
+        
         <nav>
-            <div class="logo">Węgorz<span>Polski</span></div>
+            <div class="logo">Łowcy<span>Węgorzy</span></div>
             <ul>
-                <li><a href="#opis">Opis gatunku</a></li>
-                <li><a href="#wystepowanie">Występowanie</a></li>
-                <li><a href="#ochrona">Ochrona</a></li>
-                <li><a href="#ciekawostki">Ciekawostki</a></li>
+                <li><a href="#hero">Start</a></li>
+                <li><a href="#rekordy">Rekordowe okazy</a></li>
+                <li><a href="#porady">Jak złowić giganta?</a></li>
             </ul>
         </nav>
     </header>
@@ -23,63 +26,75 @@
     <main>
         <section id="hero">
             <div class="hero-content">
-                <h1>Tajemniczy Wędrowiec: Węgorz Europejski</h1>
-                <p>Poznaj historię niezwykłej ryby, która przemierza tysiące kilometrów, by trafić do polskich jezior i rzek.</p>
-                <a href="#opis" class="btn">Dowiedz się więcej</a>
+                <h1>Rekordowe Połowy Węgorzy w Polsce</h1>
+                <p>Poznaj największe okazy wyciągnięte z polskich wód. Zobacz zdjęcia, wymiary i dowiedz się, gdzie padły historyczne rekordy.</p>
+                <a href="#rekordy" class="btn">Zobacz Rekordy</a>
             </div>
         </section>
 
-        <section id="opis" class="container">
-            <h2>Charakterystyka gatunku</h2>
-            <div class="grid">
-                <div class="text">
-                    <p>Węgorz europejski to ryba o wężowatym kształcie ciała, pokryta grubą warstwą śluzu. W Polsce jest ceniony zarówno przez wędkarzy, jak i smakoszy, choć jego populacja gwałtownie spada.</p>
+        <section id="rekordy" class="container">
+            <h2>Największe złowione okazy</h2>
+            <div class="cards-grid">
+                
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1516570161787-2faa7afd2e17?q=80&w=600" alt="Zdjęcie poglądowe węgorza">
+                    <div class="card-content">
+                        <h3>Oficjalny Rekord Polski</h3>
+                        <p class="location">Jezioro Jaśkowickie (1994)</p>
+                        <ul class="stats">
+                            <li><strong>Waga:</strong> 6,43 kg</li>
+                            <li><strong>Długość:</strong> 144 cm</li>
+                            <li><strong>Łowca:</strong> J. Borko</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?q=80&w=600" alt="Zdjęcie węgorza w wodzie">
+                    <div class="card-content">
+                        <h3>Wielki okaz z Mazur</h3>
+                        <p class="location">Jezioro Śniardwy (2008)</p>
+                        <ul class="stats">
+                            <li><strong>Waga:</strong> 5,12 kg</li>
+                            <li><strong>Długość:</strong> 132 cm</li>
+                            <li><strong>Łowca:</strong> Nieznany</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1524704654690-b56c05c78a00?q=80&w=600" alt="Wędkarski sprzęt">
+                    <div class="card-content">
+                        <h3>Rzeczny gigant</h3>
+                        <p class="location">Rzeka Odra (2015)</p>
+                        <ul class="stats">
+                            <li><strong>Waga:</strong> 4,80 kg</li>
+                            <li><strong>Długość:</strong> 125 cm</li>
+                            <li><strong>Łowca:</strong> M. Nowak</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="porady" class="bg-light">
+            <div class="container flex-section">
+                <div class="text-box">
+                    <h2>Na co bierze rekordowy węgorz?</h2>
+                    <p>Aby myśleć o złowieniu medalowego węgorza, trzeba przygotować odpowiedni sprzęt. Węgorze to ryby drapieżne i padlinożerne, żerujące głównie nocą. Najskuteczniejsze przynęty to:</p>
                     <ul>
-                        <li><strong>Długość:</strong> do 150 cm (samice są większe).</li>
-                        <li><strong>Waga:</strong> średnio od 0,5 do 2 kg.</li>
-                        <li><strong>Aktywność:</strong> Ryba nocna, dzień spędza zagrzebana w mule.</li>
+                        <li>Pęczek czerwonych robaków (rosówek).</li>
+                        <li>Martwa rybka (ukleja, płotka).</li>
+                        <li>Kawałki wątróbki drobiowej.</li>
                     </ul>
                 </div>
-                <div class="image-placeholder">
-                    <p>[Miejsce na zdjęcie węgorza]</p>
-                </div>
             </div>
-        </section>
-
-        
-
-        <section id="wystepowanie" class="bg-light">
-            <div class="container">
-                <h2>Gdzie można go spotkać w Polsce?</h2>
-                <p>Węgorze występują w niemal całym kraju, jednak najliczniej zamieszkują:</p>
-                <ol>
-                    <li>Jeziora Mazurskie i Pomorskie.</li>
-                    <li>Zalew Wiślany i Szczeciński.</li>
-                    <li>Rzeki dorzecza Wisły i Odry.</li>
-                </ol>
-            </div>
-        </section>
-
-        <section id="ochrona" class="container">
-            <h2>Status ochrony</h2>
-            <p>Węgorz jest obecnie gatunkiem <strong>krytycznie zagrożonym</strong>. W Polsce obowiązują ścisłe okresy i wymiary ochronne:</p>
-            <table>
-                <tr>
-                    <th>Okres ochronny</th>
-                    <th>Wymiar ochronny</th>
-                    <th>Limit dobowy</th>
-                </tr>
-                <tr>
-                    <td>od 1 grudnia do 31 marca</td>
-                    <td>do 50 cm</td>
-                    <td>2 sztuki</td>
-                </tr>
-            </table>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2024 Projekt na zajęcia - Węgorze w Polsce. Wszystkie prawa zastrzeżone.</p>
+        <p>&copy; 2026 Projekt zaliczeniowy z przedmiotu WSP.</p>
     </footer>
 
 </body>
