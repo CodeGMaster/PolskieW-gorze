@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Węgorz w Polsce - Tajemnice Polskich Wód</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Węgorz<span>Polski</span></div>
+            <ul>
+                <li><a href="#opis">Opis gatunku</a></li>
+                <li><a href="#wystepowanie">Występowanie</a></li>
+                <li><a href="#ochrona">Ochrona</a></li>
+                <li><a href="#ciekawostki">Ciekawostki</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h1>Tajemniczy Wędrowiec: Węgorz Europejski</h1>
+                <p>Poznaj historię niezwykłej ryby, która przemierza tysiące kilometrów, by trafić do polskich jezior i rzek.</p>
+                <a href="#opis" class="btn">Dowiedz się więcej</a>
+            </div>
+        </section>
+
+        <section id="opis" class="container">
+            <h2>Charakterystyka gatunku</h2>
+            <div class="grid">
+                <div class="text">
+                    <p>Węgorz europejski to ryba o wężowatym kształcie ciała, pokryta grubą warstwą śluzu. W Polsce jest ceniony zarówno przez wędkarzy, jak i smakoszy, choć jego populacja gwałtownie spada.</p>
+                    <ul>
+                        <li><strong>Długość:</strong> do 150 cm (samice są większe).</li>
+                        <li><strong>Waga:</strong> średnio od 0,5 do 2 kg.</li>
+                        <li><strong>Aktywność:</strong> Ryba nocna, dzień spędza zagrzebana w mule.</li>
+                    </ul>
+                </div>
+                <div class="image-placeholder">
+                    <p>[Miejsce na zdjęcie węgorza]</p>
+                </div>
+            </div>
+        </section>
+
+        
+
+        <section id="wystepowanie" class="bg-light">
+            <div class="container">
+                <h2>Gdzie można go spotkać w Polsce?</h2>
+                <p>Węgorze występują w niemal całym kraju, jednak najliczniej zamieszkują:</p>
+                <ol>
+                    <li>Jeziora Mazurskie i Pomorskie.</li>
+                    <li>Zalew Wiślany i Szczeciński.</li>
+                    <li>Rzeki dorzecza Wisły i Odry.</li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="ochrona" class="container">
+            <h2>Status ochrony</h2>
+            <p>Węgorz jest obecnie gatunkiem <strong>krytycznie zagrożonym</strong>. W Polsce obowiązują ścisłe okresy i wymiary ochronne:</p>
+            <table>
+                <tr>
+                    <th>Okres ochronny</th>
+                    <th>Wymiar ochronny</th>
+                    <th>Limit dobowy</th>
+                </tr>
+                <tr>
+                    <td>od 1 grudnia do 31 marca</td>
+                    <td>do 50 cm</td>
+                    <td>2 sztuki</td>
+                </tr>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Projekt na zajęcia - Węgorze w Polsce. Wszystkie prawa zastrzeżone.</p>
+    </footer>
+
+</body>
+</html>
